@@ -78,85 +78,101 @@ const PROPS = {
   P86: 'composers', P344: 'cinematographers', P57: 'directors', P161: 'cast',
 };
 
-const API = 'https://www.wikidata.org/w/api.php';
 const labelCache = new Map();
 
-// Entities by id through the Wikidata API (much faster than SPARQL for this).
-async function entities(ids, props) {
-  const out = {};
-  for (let i = 0; i < ids.length; i += 50) {
-    const chunk = ids.slice(i, i + 50);
-    const url = `${API}?action=wbgetentities&format=json&ids=${chunk.join('|')}&props=${props}&languages=en|mul&sitefilter=enwiki`;
-    const data = await get(url, 'application/json');
-    Object.assign(out, data.entities || {});
-    await sleep(700); // Wikidata asks bots to go slowly
-  }
-  return out;
-}
-const labelOf = (e) => (e && e.labels && (e.labels.en || e.labels.mul) || {}).value || null;
-
+// English (or language-neutral) labels, 200 ids per SPARQL query.
 async function labels(ids) {
   const need = [...new Set(ids)].filter((id) => !labelCache.has(id));
-  if (need.length) {
-    const ents = await entities(need, 'labels');
-    for (const id of need) labelCache.set(id, labelOf(ents[id]));
+  for (let i = 0; i < need.length; i += 200) {
+    const chunk = need.slice(i, i + 200);
+    const rows = await sparql(`SELECT ?x ?en ?mul WHERE { VALUES ?x { ${chunk.map((id) => 'wd:' + id).join(' ')} }
+      OPTIONAL { ?x rdfs:label ?en . FILTER(LANG(?en) = "en") }
+      OPTIONAL { ?x rdfs:label ?mul . FILTER(LANG(?mul) = "mul") } }`);
+    const got = {};
+    for (const r of rows) got[qid(r.x)] = r.en || r.mul || null; // English first
+    for (const id of chunk) labelCache.set(id, got[id] || null);
   }
 }
 
 async function filmFacts(ids) {
-  const ents = await entities(ids, 'claims|labels|sitelinks');
-  const claimsOf = (e, p) => ((e.claims || {})[p] || []).filter((c) => c.rank !== 'deprecated' && c.mainsnak && c.mainsnak.datavalue);
-  const refs = [];
-  for (const e of Object.values(ents)) {
-    for (const p of Object.keys(PROPS)) {
-      if (p === 'P577' || p === 'P161') continue;
-      for (const c of claimsOf(e, p)) if (c.mainsnak.datavalue.value.id) refs.push(c.mainsnak.datavalue.value.id);
+  const values = ids.map((id) => `wd:${id}`).join(' ');
+  const pList = [...Object.keys(PROPS), 'P31'].map((p) => `p:${p}`).join(' ');
+  const [base, rels, durations] = await Promise.all([
+    sparql(`SELECT ?film ?article WHERE { VALUES ?film { ${values} }
+      ?article schema:about ?film ; schema:isPartOf <https://en.wikipedia.org/> . }`),
+    sparql(`SELECT ?film ?p ?v WHERE { VALUES ?film { ${values} } VALUES ?p { ${pList} }
+      ?film ?p ?st . ?prop wikibase:claim ?p ; wikibase:statementProperty ?ps . ?st ?ps ?v .
+      ?st wikibase:rank ?rank . FILTER(?rank != wikibase:DeprecatedRank) }`),
+    sparql(`SELECT ?film ?amount ?unit WHERE { VALUES ?film { ${values} }
+      ?film p:P2047 ?st . ?st psv:P2047 ?q . ?st wikibase:rank ?rank . FILTER(?rank != wikibase:DeprecatedRank)
+      ?q wikibase:quantityAmount ?amount ; wikibase:quantityUnit ?unit . }`),
+  ]);
+  const films = {};
+  for (const r of base) {
+    const id = qid(r.film);
+    films[id] = { id, title: null, article: decodeURIComponent(r.article.replace('https://en.wikipedia.org/wiki/', '')).replace(/_/g, ' '), durations: [], castIds: [], types: [] };
+    for (const key of Object.values(PROPS)) films[id][key] = [];
+  }
+  const raw = {};
+  for (const r of rels) {
+    const f = films[qid(r.film)];
+    if (!f) continue;
+    const p = r.p.split('/').pop();
+    if (p === 'P577') { if (/^\d{4}-/.test(r.v)) f.dates.push(r.v.slice(0, 10)); continue; }
+    if (!r.v.startsWith('http://www.wikidata.org/entity/')) continue;
+    const v = qid(r.v);
+    if (p === 'P31') { f.types.push(v); continue; }
+    if (p === 'P161') { f.castIds.push(v); continue; }
+    (raw[f.id] = raw[f.id] || []).push([PROPS[p], v]);
+  }
+  await labels([...Object.keys(films), ...Object.values(raw).flat().map(([, v]) => v)]);
+  for (const f of Object.values(films)) {
+    f.title = labelCache.get(f.id);
+    for (const [key, v] of raw[f.id] || []) {
+      const label = labelCache.get(v);
+      if (label && !f[key].some((x) => x.label === label)) f[key].push({ label });
     }
   }
-  await labels(refs);
-  const films = [];
-  for (const id of ids) {
-    const e = ents[id];
-    if (!e || !e.sitelinks || !e.sitelinks.enwiki) continue;
-    const title = labelOf(e);
-    if (!title) continue;
-    const f = { id, title, article: e.sitelinks.enwiki.title, durations: [], castIds: [] };
-    for (const [p, key] of Object.entries(PROPS)) {
-      f[key] = [];
-      for (const c of claimsOf(e, p)) {
-        const v = c.mainsnak.datavalue.value;
-        if (p === 'P577') { if (v.time) f.dates.push(v.time.replace(/^\+/, '').slice(0, 10)); continue; }
-        if (p === 'P161') { f.castIds.push(v.id); continue; }
-        const label = labelCache.get(v.id);
-        if (label && !f[key].some((x) => x.label === label)) f[key].push({ label });
-      }
-    }
-    for (const c of claimsOf(e, 'P2047')) {
-      const v = c.mainsnak.datavalue.value;
-      const amt = Number(v.amount);
-      const unit = String(v.unit).split('/').pop();
-      const minutes = unit === 'Q7727' ? amt : unit === 'Q11574' ? amt / 60 : unit === 'Q25235' ? amt * 60 : null;
-      if (minutes) f.durations.push(Math.round(minutes));
-    }
-    // Films only: drop anything also typed as a TV film, series or episode.
-    const types = claimsOf(e, 'P31').map((c) => c.mainsnak.datavalue.value.id);
-    if (types.some((t) => ['Q506240', 'Q5398426', 'Q21191270', 'Q1259759'].includes(t))) continue;
-    films.push(f);
+  for (const r of durations) {
+    const f = films[qid(r.film)];
+    if (!f) continue;
+    const amt = Number(r.amount);
+    const unit = r.unit.split('/').pop();
+    const minutes = unit === 'Q7727' ? amt : unit === 'Q11574' ? amt / 60 : unit === 'Q25235' ? amt * 60 : null;
+    if (minutes) f.durations.push(Math.round(minutes));
   }
-  return films;
+  // Films only: drop anything also typed as a TV film, series or episode.
+  return Object.values(films).filter((f) => f.title && !f.types.some((t) => ['Q506240', 'Q5398426', 'Q21191270', 'Q1259759'].includes(t)));
 }
 
-async function wikitext(title) {
+const cacheFile = (title) => path.join(CACHE_DIR, encodeURIComponent(title) + '.txt');
+
+// Article wikitext, 20 pages per request (Wikipedia rate-limits single fetches).
+async function wikitexts(titles) {
   fs.mkdirSync(CACHE_DIR, { recursive: true });
-  const file = path.join(CACHE_DIR, encodeURIComponent(title) + '.txt');
-  if (fs.existsSync(file)) return fs.readFileSync(file, 'utf8');
-  const url = `${WIKI}?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&redirects=1&titles=${encodeURIComponent(title)}`;
-  const data = await get(url, 'application/json');
-  const page = data.query && data.query.pages && data.query.pages[0];
-  const text = page && page.revisions ? page.revisions[0].slots.main.content : '';
-  fs.writeFileSync(file, text);
-  await sleep(120); // stay well under Wikipedia's polite request rate
-  return text;
+  const out = {};
+  const need = [];
+  for (const t of titles) {
+    if (fs.existsSync(cacheFile(t))) out[t] = fs.readFileSync(cacheFile(t), 'utf8');
+    else need.push(t);
+  }
+  for (let i = 0; i < need.length; i += 20) {
+    const chunk = need.slice(i, i + 20);
+    const url = `${WIKI}?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&redirects=1&maxlag=5&titles=${encodeURIComponent(chunk.join('|'))}`;
+    const data = await get(url, 'application/json');
+    const q = data.query || {};
+    const back = {};
+    for (const n of q.normalized || []) back[n.to] = n.from;
+    for (const r of q.redirects || []) back[r.to] = back[r.from] || r.from;
+    for (const page of q.pages || []) {
+      const text = page.revisions ? page.revisions[0].slots.main.content : '';
+      const asked = back[page.title] || page.title;
+      out[asked] = text;
+      fs.writeFileSync(cacheFile(asked), text);
+    }
+    await sleep(1000);
+  }
+  return out;
 }
 
 // Wikipedia page titles -> Wikidata ids, 50 at a time.
@@ -194,8 +210,11 @@ async function main() {
     let facts;
     try { facts = await filmFacts(batch); } catch (e) { console.warn('Batch failed, skipping:', e.message); continue; }
     const texts = {};
+    let pages = {};
+    try { pages = await wikitexts(facts.map((f) => f.article)); } catch (e) { console.warn('Wikipedia batch failed:', e.message); }
     for (const f of facts) {
-      try { texts[f.id] = await wikitext(f.article); } catch (e) { dropped.push({ id: f.id, title: f.title, reasons: ['wikipedia fetch failed: ' + e.message] }); }
+      if (pages[f.article]) texts[f.id] = pages[f.article];
+      else dropped.push({ id: f.id, title: f.title, reasons: ['wikipedia fetch failed'] });
     }
     // Leads: the people linked in each infobox's "starring", in order.
     const links = {};
