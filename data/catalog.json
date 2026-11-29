@@ -1,0 +1,2225 @@
+{
+ "built": "2026-11-29T16:19:07.281Z",
+ "source": "Wikidata (CC0), cross-checked with English Wikipedia",
+ "movies": [
+  {
+   "id": "Q134773",
+   "title": "Forrest Gump",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Forrest_Gump",
+   "year": 1994,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "comedy",
+    "drama"
+   ],
+   "runtime": 140,
+   "setIn": [
+    "Alabama",
+    "Arizona"
+   ],
+   "filmedIn": [
+    "California",
+    "North Carolina"
+   ],
+   "composers": [
+    "Alan Silvestri"
+   ],
+   "cinematographers": [
+    "Don Burgess"
+   ],
+   "directors": [
+    "Robert Zemeckis"
+   ],
+   "leads": [
+    "Tom Hanks",
+    "Robin Wright"
+   ],
+   "links": 138
+  },
+  {
+   "id": "Q44578",
+   "title": "Titanic",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
+   "year": 1997,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "romance",
+    "historical"
+   ],
+   "runtime": 195,
+   "setIn": [
+    "North Atlantic Ocean",
+    "Southampton"
+   ],
+   "filmedIn": [
+    "San Francisco",
+    "Vancouver"
+   ],
+   "composers": [
+    "James Horner"
+   ],
+   "cinematographers": [
+    "Russell Carpenter"
+   ],
+   "directors": [
+    "James Cameron"
+   ],
+   "leads": [
+    "Leonardo DiCaprio",
+    "Kate Winslet"
+   ],
+   "links": 138
+  },
+  {
+   "id": "Q47703",
+   "title": "The Godfather",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/The_Godfather",
+   "year": 1972,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "epic"
+   ],
+   "runtime": 175,
+   "setIn": [
+    "New York City",
+    "Los Angeles"
+   ],
+   "filmedIn": [
+    "Long Island",
+    "New York City"
+   ],
+   "composers": [
+    "Nino Rota"
+   ],
+   "cinematographers": [
+    "Gordon Willis"
+   ],
+   "directors": [
+    "Francis Ford Coppola"
+   ],
+   "leads": [
+    "Marlon Brando",
+    "Al Pacino"
+   ],
+   "links": 133
+  },
+  {
+   "id": "Q24871",
+   "title": "Avatar",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Avatar_(2009_film)",
+   "year": 2009,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "science fiction",
+    "epic"
+   ],
+   "runtime": 160,
+   "setIn": [
+    "Pandora"
+   ],
+   "filmedIn": [
+    "California",
+    "Hawaii"
+   ],
+   "composers": [
+    "James Horner"
+   ],
+   "cinematographers": [
+    "Mauro Fiore"
+   ],
+   "directors": [
+    "James Cameron"
+   ],
+   "leads": [
+    "Sam Worthington",
+    "Zoe Saldaña"
+   ],
+   "links": 122
+  },
+  {
+   "id": "Q128518",
+   "title": "Gladiator",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Gladiator_(2000_film)",
+   "year": 2000,
+   "countries": [
+    "United Kingdom",
+    "United States"
+   ],
+   "genres": [
+    "action",
+    "drama",
+    "adventure",
+    "epic"
+   ],
+   "runtime": 155,
+   "setIn": [
+    "Algeria",
+    "Rome"
+   ],
+   "filmedIn": [
+    "Malta",
+    "Morocco"
+   ],
+   "composers": [
+    "Hans Zimmer",
+    "Lisa Gerrard"
+   ],
+   "cinematographers": [
+    "John Mathieson"
+   ],
+   "directors": [
+    "Ridley Scott"
+   ],
+   "leads": [
+    "Russell Crowe",
+    "Joaquin Phoenix"
+   ],
+   "links": 108
+  },
+  {
+   "id": "Q132689",
+   "title": "Casablanca",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Casablanca_(film)",
+   "year": 1942,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "war",
+    "drama"
+   ],
+   "runtime": 100,
+   "setIn": [],
+   "filmedIn": [
+    "California"
+   ],
+   "composers": [
+    "Max Steiner"
+   ],
+   "cinematographers": [
+    "Arthur Edeson"
+   ],
+   "directors": [
+    "Michael Curtiz"
+   ],
+   "leads": [
+    "Humphrey Bogart",
+    "Ingrid Bergman"
+   ],
+   "links": 107
+  },
+  {
+   "id": "Q172241",
+   "title": "The Shawshank Redemption",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/The_Shawshank_Redemption",
+   "year": 1994,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "drama"
+   ],
+   "runtime": 140,
+   "setIn": [
+    "Maine",
+    "Shawshank State Prison"
+   ],
+   "filmedIn": [
+    "Mansfield",
+    "Ashland"
+   ],
+   "composers": [
+    "Thomas Newman"
+   ],
+   "cinematographers": [
+    "Roger Deakins"
+   ],
+   "directors": [
+    "Frank Darabont"
+   ],
+   "leads": [
+    "Tim Robbins",
+    "Morgan Freeman"
+   ],
+   "links": 107
+  },
+  {
+   "id": "Q91540",
+   "title": "Back to the Future",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+   "year": 1985,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "science fiction"
+   ],
+   "runtime": 115,
+   "setIn": [
+    "Hill Valley"
+   ],
+   "filmedIn": [
+    "Los Angeles",
+    "Gamble House"
+   ],
+   "composers": [
+    "Alan Silvestri"
+   ],
+   "cinematographers": [
+    "Dean Cundey"
+   ],
+   "directors": [
+    "Robert Zemeckis"
+   ],
+   "leads": [
+    "Michael J. Fox",
+    "Christopher Lloyd"
+   ],
+   "links": 103
+  },
+  {
+   "id": "Q133654",
+   "title": "The Silence of the Lambs",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/The_Silence_of_the_Lambs_(film)",
+   "year": 1991,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "thriller",
+    "horror"
+   ],
+   "runtime": 120,
+   "setIn": [
+    "Washington, D.C.",
+    "Baltimore"
+   ],
+   "filmedIn": [
+    "Pittsburgh",
+    "FBI Academy"
+   ],
+   "composers": [
+    "Howard Shore"
+   ],
+   "cinematographers": [
+    "Tak Fujimoto"
+   ],
+   "directors": [
+    "Jonathan Demme"
+   ],
+   "leads": [
+    "Jodie Foster",
+    "Anthony Hopkins"
+   ],
+   "links": 103
+  },
+  {
+   "id": "Q483941",
+   "title": "Schindler's List",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Schindler's_List",
+   "year": 1993,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "drama",
+    "historical",
+    "war"
+   ],
+   "runtime": 195,
+   "setIn": [
+    "Kraków",
+    "Kraków Ghetto"
+   ],
+   "filmedIn": [
+    "Kraków"
+   ],
+   "composers": [
+    "John Williams"
+   ],
+   "cinematographers": [
+    "Janusz Kamiński"
+   ],
+   "directors": [
+    "Steven Spielberg"
+   ],
+   "leads": [
+    "Liam Neeson",
+    "Ben Kingsley"
+   ],
+   "links": 102
+  },
+  {
+   "id": "Q162255",
+   "title": "The Terminator",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/The_Terminator",
+   "year": 1984,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "action",
+    "science fiction"
+   ],
+   "runtime": 105,
+   "setIn": [
+    "Los Angeles"
+   ],
+   "filmedIn": [
+    "Los Angeles"
+   ],
+   "composers": [
+    "Brad Fiedel"
+   ],
+   "cinematographers": [
+    "Adam Greenberg"
+   ],
+   "directors": [
+    "James Cameron"
+   ],
+   "leads": [
+    "Arnold Schwarzenegger",
+    "Michael Biehn"
+   ],
+   "links": 100
+  },
+  {
+   "id": "Q102438",
+   "title": "Harry Potter and the Philosopher's Stone",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
+   "year": 2001,
+   "countries": [
+    "United Kingdom",
+    "United States"
+   ],
+   "genres": [
+    "fantasy"
+   ],
+   "runtime": 150,
+   "setIn": [
+    "London"
+   ],
+   "filmedIn": [
+    "Alnwick Castle",
+    "Gloucester Cathedral"
+   ],
+   "composers": [
+    "John Williams"
+   ],
+   "cinematographers": [
+    "John Seale"
+   ],
+   "directors": [
+    "Chris Columbus"
+   ],
+   "leads": [
+    "Daniel Radcliffe",
+    "Rupert Grint"
+   ],
+   "links": 99
+  },
+  {
+   "id": "Q167726",
+   "title": "Jurassic Park",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Jurassic_Park",
+   "year": 1993,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "science fiction"
+   ],
+   "runtime": 125,
+   "setIn": [
+    "Costa Rica",
+    "Isla Nublar"
+   ],
+   "filmedIn": [
+    "Hawaii",
+    "Kauaʻi"
+   ],
+   "composers": [
+    "John Williams"
+   ],
+   "cinematographers": [
+    "Dean Cundey"
+   ],
+   "directors": [
+    "Steven Spielberg"
+   ],
+   "leads": [
+    "Sam Neill",
+    "Laura Dern"
+   ],
+   "links": 99
+  },
+  {
+   "id": "Q13417189",
+   "title": "Interstellar",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Interstellar_(film)",
+   "year": 2014,
+   "countries": [
+    "United States",
+    "United Kingdom"
+   ],
+   "genres": [
+    "science fiction",
+    "dystopian",
+    "drama"
+   ],
+   "runtime": 170,
+   "setIn": [
+    "Colorado",
+    "Endurance"
+   ],
+   "filmedIn": [
+    "Iceland",
+    "Los Angeles"
+   ],
+   "composers": [
+    "Hans Zimmer"
+   ],
+   "cinematographers": [
+    "Hoyte van Hoytema"
+   ],
+   "directors": [
+    "Christopher Nolan"
+   ],
+   "leads": [
+    "Matthew McConaughey",
+    "Anne Hathaway"
+   ],
+   "links": 98
+  },
+  {
+   "id": "Q5890",
+   "title": "V for Vendetta",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/V_for_Vendetta_(film)",
+   "year": 2005,
+   "countries": [
+    "United States",
+    "United Kingdom",
+    "Germany"
+   ],
+   "genres": [
+    "dystopian"
+   ],
+   "runtime": 135,
+   "setIn": [
+    "London"
+   ],
+   "filmedIn": [
+    "Berlin",
+    "Pinewood Studios"
+   ],
+   "composers": [
+    "Dario Marianelli"
+   ],
+   "cinematographers": [
+    "Adrian Biddle"
+   ],
+   "directors": [
+    "James McTeigue"
+   ],
+   "leads": [
+    "Natalie Portman",
+    "Hugo Weaving"
+   ],
+   "links": 98
+  },
+  {
+   "id": "Q127367",
+   "title": "The Lord of the Rings: The Fellowship of the Ring",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings%3A_The_Fellowship_of_the_Ring",
+   "year": 2001,
+   "countries": [
+    "New Zealand",
+    "United States"
+   ],
+   "genres": [
+    "fantasy"
+   ],
+   "runtime": 180,
+   "setIn": [
+    "Middle-earth"
+   ],
+   "filmedIn": [
+    "New Zealand",
+    "Waiau River"
+   ],
+   "composers": [
+    "Howard Shore"
+   ],
+   "cinematographers": [
+    "Andrew Lesnie"
+   ],
+   "directors": [
+    "Peter Jackson"
+   ],
+   "leads": [
+    "Elijah Wood",
+    "Ian McKellen"
+   ],
+   "links": 97
+  },
+  {
+   "id": "Q25188",
+   "title": "Inception",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Inception",
+   "year": 2010,
+   "countries": [
+    "United Kingdom",
+    "United States"
+   ],
+   "genres": [
+    "heist",
+    "science fiction"
+   ],
+   "runtime": 150,
+   "setIn": [
+    "Los Angeles",
+    "Paris"
+   ],
+   "filmedIn": [
+    "California",
+    "Malibu"
+   ],
+   "composers": [
+    "Hans Zimmer"
+   ],
+   "cinematographers": [
+    "Wally Pfister"
+   ],
+   "directors": [
+    "Christopher Nolan"
+   ],
+   "leads": [
+    "Leonardo DiCaprio",
+    "Ken Watanabe"
+   ],
+   "links": 97
+  },
+  {
+   "id": "Q182218",
+   "title": "The Avengers",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)",
+   "year": 2012,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "superhero"
+   ],
+   "runtime": 145,
+   "setIn": [
+    "New York City",
+    "Kolkata"
+   ],
+   "filmedIn": [
+    "Long Island",
+    "New York City"
+   ],
+   "composers": [
+    "Alan Silvestri"
+   ],
+   "cinematographers": [
+    "Seamus McGarvey"
+   ],
+   "directors": [
+    "Joss Whedon"
+   ],
+   "leads": [
+    "Robert Downey Jr.",
+    "Chris Evans"
+   ],
+   "links": 96
+  },
+  {
+   "id": "Q17738",
+   "title": "Star Wars: Episode IV – A New Hope",
+   "altTitles": [
+    "Star Wars"
+   ],
+   "wikipedia": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+   "year": 1977,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "space opera"
+   ],
+   "runtime": 120,
+   "setIn": [
+    "Tatooine",
+    "Death Star"
+   ],
+   "filmedIn": [
+    "Tikal",
+    "California"
+   ],
+   "composers": [
+    "John Williams"
+   ],
+   "cinematographers": [
+    "Gilbert Taylor"
+   ],
+   "directors": [
+    "George Lucas"
+   ],
+   "leads": [
+    "Mark Hamill",
+    "Harrison Ford"
+   ],
+   "links": 96
+  },
+  {
+   "id": "Q41483",
+   "title": "The Good, the Bad and the Ugly",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/The_Good%2C_the_Bad_and_the_Ugly",
+   "year": 1966,
+   "countries": [
+    "Italy"
+   ],
+   "genres": [
+    "western",
+    "epic"
+   ],
+   "runtime": 175,
+   "setIn": [
+    "New Mexico"
+   ],
+   "filmedIn": [
+    "Madrid",
+    "Spain"
+   ],
+   "composers": [
+    "Ennio Morricone"
+   ],
+   "cinematographers": [
+    "Tonino Delli Colli"
+   ],
+   "directors": [
+    "Sergio Leone"
+   ],
+   "leads": [
+    "Clint Eastwood",
+    "Eli Wallach"
+   ],
+   "links": 95
+  },
+  {
+   "id": "Q102244",
+   "title": "Harry Potter and the Chamber of Secrets",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Chamber_of_Secrets_(film)",
+   "year": 2002,
+   "countries": [
+    "United Kingdom",
+    "United States"
+   ],
+   "genres": [
+    "fantasy"
+   ],
+   "runtime": 160,
+   "setIn": [
+    "London",
+    "England"
+   ],
+   "filmedIn": [
+    "London",
+    "Oxfordshire"
+   ],
+   "composers": [
+    "John Williams"
+   ],
+   "cinematographers": [
+    "Roger Pratt"
+   ],
+   "directors": [
+    "Chris Columbus"
+   ],
+   "leads": [
+    "Daniel Radcliffe",
+    "Rupert Grint"
+   ],
+   "links": 94
+  },
+  {
+   "id": "Q131074",
+   "title": "The Lord of the Rings: The Return of the King",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings%3A_The_Return_of_the_King",
+   "year": 2003,
+   "countries": [
+    "New Zealand",
+    "United States"
+   ],
+   "genres": [
+    "fantasy"
+   ],
+   "runtime": 200,
+   "setIn": [
+    "Middle-earth"
+   ],
+   "filmedIn": [
+    "New Zealand"
+   ],
+   "composers": [
+    "Howard Shore"
+   ],
+   "cinematographers": [
+    "Andrew Lesnie"
+   ],
+   "directors": [
+    "Peter Jackson"
+   ],
+   "leads": [
+    "Elijah Wood",
+    "Ian McKellen"
+   ],
+   "links": 93
+  },
+  {
+   "id": "Q162729",
+   "title": "Braveheart",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Braveheart",
+   "year": 1995,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "drama",
+    "war"
+   ],
+   "runtime": 175,
+   "setIn": [
+    "Kingdom of Scotland"
+   ],
+   "filmedIn": [],
+   "composers": [
+    "James Horner"
+   ],
+   "cinematographers": [
+    "John Toll"
+   ],
+   "directors": [
+    "Mel Gibson"
+   ],
+   "leads": [
+    "Sophie Marceau",
+    "Patrick McGoohan"
+   ],
+   "links": 92
+  },
+  {
+   "id": "Q170564",
+   "title": "Terminator 2: Judgment Day",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Terminator_2%3A_Judgment_Day",
+   "year": 1991,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "action",
+    "science fiction"
+   ],
+   "runtime": 135,
+   "setIn": [
+    "Los Angeles",
+    "California"
+   ],
+   "filmedIn": [
+    "California",
+    "New Mexico"
+   ],
+   "composers": [
+    "Brad Fiedel"
+   ],
+   "cinematographers": [
+    "Adam Greenberg"
+   ],
+   "directors": [
+    "James Cameron"
+   ],
+   "leads": [
+    "Arnold Schwarzenegger",
+    "Linda Hamilton"
+   ],
+   "links": 92
+  },
+  {
+   "id": "Q102448",
+   "title": "Harry Potter and the Prisoner of Azkaban",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+   "year": 2004,
+   "countries": [
+    "United States",
+    "United Kingdom"
+   ],
+   "genres": [
+    "fantasy"
+   ],
+   "runtime": 140,
+   "setIn": [
+    "London",
+    "England"
+   ],
+   "filmedIn": [],
+   "composers": [
+    "John Williams"
+   ],
+   "cinematographers": [
+    "Michael Seresin"
+   ],
+   "directors": [
+    "Alfonso Cuarón"
+   ],
+   "leads": [
+    "Daniel Radcliffe",
+    "Rupert Grint"
+   ],
+   "links": 90
+  },
+  {
+   "id": "Q23781155",
+   "title": "Avengers: Endgame",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Avengers%3A_Endgame",
+   "year": 2019,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "superhero"
+   ],
+   "runtime": 180,
+   "setIn": [
+    "Tokyo",
+    "New York"
+   ],
+   "filmedIn": [
+    "Pinewood Atlanta Studios"
+   ],
+   "composers": [
+    "Alan Silvestri"
+   ],
+   "cinematographers": [
+    "Trent Opaloch"
+   ],
+   "directors": [
+    "Anthony Russo",
+    "Joe Russo"
+   ],
+   "leads": [
+    "Robert Downey Jr.",
+    "Chris Evans"
+   ],
+   "links": 90
+  },
+  {
+   "id": "Q164963",
+   "title": "The Lord of the Rings: The Two Towers",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings%3A_The_Two_Towers",
+   "year": 2002,
+   "countries": [
+    "New Zealand",
+    "United States"
+   ],
+   "genres": [
+    "fantasy"
+   ],
+   "runtime": 180,
+   "setIn": [
+    "Middle-earth"
+   ],
+   "filmedIn": [
+    "New Zealand",
+    "Mount Sunday"
+   ],
+   "composers": [
+    "Howard Shore"
+   ],
+   "cinematographers": [
+    "Andrew Lesnie"
+   ],
+   "directors": [
+    "Peter Jackson"
+   ],
+   "leads": [
+    "Elijah Wood",
+    "Ian McKellen"
+   ],
+   "links": 88
+  },
+  {
+   "id": "Q164103",
+   "title": "A Beautiful Mind",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/A_Beautiful_Mind",
+   "year": 2001,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "biographical",
+    "drama"
+   ],
+   "runtime": 135,
+   "setIn": [
+    "New Jersey"
+   ],
+   "filmedIn": [
+    "New Jersey",
+    "Princeton University"
+   ],
+   "composers": [
+    "James Horner"
+   ],
+   "cinematographers": [
+    "Roger Deakins"
+   ],
+   "directors": [
+    "Ron Howard"
+   ],
+   "leads": [
+    "Russell Crowe",
+    "Ed Harris"
+   ],
+   "links": 87
+  },
+  {
+   "id": "Q165817",
+   "title": "Saving Private Ryan",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Saving_Private_Ryan",
+   "year": 1998,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "war",
+    "action"
+   ],
+   "runtime": 170,
+   "setIn": [
+    "Normandy",
+    "Omaha Beach"
+   ],
+   "filmedIn": [
+    "Ireland",
+    "County Wexford"
+   ],
+   "composers": [
+    "John Williams"
+   ],
+   "cinematographers": [
+    "Janusz Kamiński"
+   ],
+   "directors": [
+    "Steven Spielberg"
+   ],
+   "leads": [
+    "Tom Hanks",
+    "Edward Burns"
+   ],
+   "links": 87
+  },
+  {
+   "id": "Q184768",
+   "title": "The Godfather Part II",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/The_Godfather_Part_II",
+   "year": 1974,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "epic"
+   ],
+   "runtime": 200,
+   "setIn": [
+    "New York City",
+    "Havana"
+   ],
+   "filmedIn": [
+    "New York City",
+    "Miami"
+   ],
+   "composers": [
+    "Nino Rota"
+   ],
+   "cinematographers": [
+    "Gordon Willis"
+   ],
+   "directors": [
+    "Francis Ford Coppola"
+   ],
+   "leads": [
+    "Al Pacino",
+    "Robert Duvall"
+   ],
+   "links": 86
+  },
+  {
+   "id": "Q23780914",
+   "title": "Avengers: Infinity War",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Avengers%3A_Infinity_War",
+   "year": 2018,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "superhero"
+   ],
+   "runtime": 150,
+   "setIn": [
+    "New York City",
+    "Edinburgh"
+   ],
+   "filmedIn": [],
+   "composers": [
+    "Alan Silvestri"
+   ],
+   "cinematographers": [
+    "Trent Opaloch"
+   ],
+   "directors": [
+    "Anthony Russo",
+    "Joe Russo"
+   ],
+   "leads": [
+    "Robert Downey Jr.",
+    "Chris Hemsworth"
+   ],
+   "links": 86
+  },
+  {
+   "id": "Q42051",
+   "title": "Star Wars: Episode III – Revenge of the Sith",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Star_Wars%3A_Episode_III_%E2%80%93_Revenge_of_the_Sith",
+   "year": 2005,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "space opera",
+    "epic"
+   ],
+   "runtime": 140,
+   "setIn": [
+    "Coruscant",
+    "Utapau"
+   ],
+   "filmedIn": [
+    "Sydney",
+    "Australia"
+   ],
+   "composers": [
+    "John Williams"
+   ],
+   "cinematographers": [
+    "David Tattersall"
+   ],
+   "directors": [
+    "George Lucas"
+   ],
+   "leads": [
+    "Ewan McGregor",
+    "Natalie Portman"
+   ],
+   "links": 86
+  },
+  {
+   "id": "Q166262",
+   "title": "Batman Begins",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Batman_Begins",
+   "year": 2005,
+   "countries": [
+    "United States",
+    "United Kingdom"
+   ],
+   "genres": [
+    "superhero"
+   ],
+   "runtime": 140,
+   "setIn": [
+    "Bhutan",
+    "Gotham City"
+   ],
+   "filmedIn": [
+    "Iceland",
+    "New York City"
+   ],
+   "composers": [
+    "James Newton Howard",
+    "Hans Zimmer"
+   ],
+   "cinematographers": [
+    "Wally Pfister"
+   ],
+   "directors": [
+    "Christopher Nolan"
+   ],
+   "leads": [
+    "Christian Bale",
+    "Michael Caine"
+   ],
+   "links": 85
+  },
+  {
+   "id": "Q160618",
+   "title": "Brokeback Mountain",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Brokeback_Mountain",
+   "year": 2005,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "drama"
+   ],
+   "runtime": 135,
+   "setIn": [
+    "Texas",
+    "Wyoming"
+   ],
+   "filmedIn": [
+    "Alberta"
+   ],
+   "composers": [
+    "Gustavo Santaolalla"
+   ],
+   "cinematographers": [
+    "Rodrigo Prieto"
+   ],
+   "directors": [
+    "Ang Lee"
+   ],
+   "leads": [
+    "Heath Ledger",
+    "Jake Gyllenhaal"
+   ],
+   "links": 85
+  },
+  {
+   "id": "Q184843",
+   "title": "Blade Runner",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Blade_Runner",
+   "year": 1982,
+   "countries": [
+    "United States",
+    "Hong Kong"
+   ],
+   "genres": [
+    "dystopian",
+    "science fiction"
+   ],
+   "runtime": 115,
+   "setIn": [
+    "Los Angeles"
+   ],
+   "filmedIn": [
+    "Los Angeles"
+   ],
+   "composers": [
+    "Vangelis"
+   ],
+   "cinematographers": [
+    "Jordan Cronenweth"
+   ],
+   "directors": [
+    "Ridley Scott"
+   ],
+   "leads": [
+    "Harrison Ford",
+    "Rutger Hauer"
+   ],
+   "links": 85
+  },
+  {
+   "id": "Q181795",
+   "title": "Star Wars: Episode V – The Empire Strikes Back",
+   "altTitles": [
+    "The Empire Strikes Back"
+   ],
+   "wikipedia": "https://en.wikipedia.org/wiki/The_Empire_Strikes_Back",
+   "year": 1980,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "epic",
+    "space opera"
+   ],
+   "runtime": 125,
+   "setIn": [
+    "Hoth",
+    "Dagobah"
+   ],
+   "filmedIn": [
+    "Finse"
+   ],
+   "composers": [
+    "John Williams"
+   ],
+   "cinematographers": [
+    "Peter Suschitzky"
+   ],
+   "directors": [
+    "Irvin Kershner"
+   ],
+   "leads": [
+    "Mark Hamill",
+    "Harrison Ford"
+   ],
+   "links": 84
+  },
+  {
+   "id": "Q192724",
+   "title": "Iron Man",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)",
+   "year": 2008,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "superhero"
+   ],
+   "runtime": 125,
+   "setIn": [
+    "Afghanistan",
+    "Los Angeles"
+   ],
+   "filmedIn": [
+    "Los Angeles",
+    "Caesars Palace"
+   ],
+   "composers": [
+    "Ramin Djawadi"
+   ],
+   "cinematographers": [
+    "Matthew Libatique"
+   ],
+   "directors": [
+    "Jon Favreau"
+   ],
+   "leads": [
+    "Robert Downey Jr.",
+    "Terrence Howard"
+   ],
+   "links": 84
+  },
+  {
+   "id": "Q484442",
+   "title": "Spider-Man",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Spider-Man_(2002_film)",
+   "year": 2002,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "superhero"
+   ],
+   "runtime": 120,
+   "setIn": [
+    "New York City"
+   ],
+   "filmedIn": [
+    "New York City",
+    "Los Angeles"
+   ],
+   "composers": [
+    "Danny Elfman"
+   ],
+   "cinematographers": [
+    "Don Burgess"
+   ],
+   "directors": [
+    "Sam Raimi"
+   ],
+   "leads": [
+    "Tobey Maguire",
+    "Willem Dafoe"
+   ],
+   "links": 84
+  },
+  {
+   "id": "Q24815",
+   "title": "Citizen Kane",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Citizen_Kane",
+   "year": 1941,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "drama",
+    "biographical"
+   ],
+   "runtime": 120,
+   "setIn": [
+    "New York City",
+    "Florida"
+   ],
+   "filmedIn": [
+    "San Diego"
+   ],
+   "composers": [
+    "Bernard Herrmann"
+   ],
+   "cinematographers": [
+    "Gregg Toland"
+   ],
+   "directors": [
+    "Orson Welles"
+   ],
+   "leads": [
+    "Joseph Cotten",
+    "Dorothy Comingore"
+   ],
+   "links": 84
+  },
+  {
+   "id": "Q131390",
+   "title": "300",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/300_(film)",
+   "year": 2006,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "action",
+    "epic"
+   ],
+   "runtime": 115,
+   "setIn": [
+    "Thermopylae",
+    "Ancient Greece"
+   ],
+   "filmedIn": [
+    "Montreal",
+    "Los Angeles"
+   ],
+   "composers": [
+    "Tyler Bates"
+   ],
+   "cinematographers": [
+    "Larry Fong"
+   ],
+   "directors": [
+    "Zack Snyder"
+   ],
+   "leads": [
+    "Gerard Butler",
+    "Lena Headey"
+   ],
+   "links": 83
+  },
+  {
+   "id": "Q103569",
+   "title": "Alien",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Alien_(film)",
+   "year": 1979,
+   "countries": [
+    "United States",
+    "United Kingdom"
+   ],
+   "genres": [
+    "horror",
+    "science fiction"
+   ],
+   "runtime": 115,
+   "setIn": [
+    "Acheron"
+   ],
+   "filmedIn": [
+    "Shepperton Studios",
+    "Bray Studios"
+   ],
+   "composers": [
+    "Jerry Goldsmith"
+   ],
+   "cinematographers": [
+    "Derek Vanlint"
+   ],
+   "directors": [
+    "Ridley Scott"
+   ],
+   "leads": [
+    "Tom Skerritt",
+    "Sigourney Weaver"
+   ],
+   "links": 83
+  },
+  {
+   "id": "Q161678",
+   "title": "Harry Potter and the Deathly Hallows – Part 1",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Deathly_Hallows_%E2%80%93_Part_1",
+   "year": 2010,
+   "countries": [
+    "United States",
+    "United Kingdom"
+   ],
+   "genres": [
+    "fantasy"
+   ],
+   "runtime": 145,
+   "setIn": [
+    "London"
+   ],
+   "filmedIn": [
+    "Bavaria",
+    "London"
+   ],
+   "composers": [
+    "Alexandre Desplat"
+   ],
+   "cinematographers": [
+    "Eduardo Serra"
+   ],
+   "directors": [
+    "David Yates"
+   ],
+   "leads": [
+    "Daniel Radcliffe",
+    "Rupert Grint"
+   ],
+   "links": 83
+  },
+  {
+   "id": "Q105031",
+   "title": "Home Alone",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Home_Alone",
+   "year": 1990,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "comedy",
+    "family"
+   ],
+   "runtime": 105,
+   "setIn": [
+    "Chicago",
+    "Paris"
+   ],
+   "filmedIn": [
+    "Grace Episcopal Church"
+   ],
+   "composers": [
+    "John Williams"
+   ],
+   "cinematographers": [
+    "Julio Macat"
+   ],
+   "directors": [
+    "Chris Columbus"
+   ],
+   "leads": [
+    "Macaulay Culkin",
+    "Joe Pesci"
+   ],
+   "links": 82
+  },
+  {
+   "id": "Q181069",
+   "title": "Star Wars: Episode II – Attack of the Clones",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Star_Wars%3A_Episode_II_%E2%80%93_Attack_of_the_Clones",
+   "year": 2002,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "epic",
+    "space opera"
+   ],
+   "runtime": 140,
+   "setIn": [
+    "Coruscant",
+    "Naboo"
+   ],
+   "filmedIn": [
+    "Lake Como",
+    "Sydney"
+   ],
+   "composers": [
+    "John Williams"
+   ],
+   "cinematographers": [
+    "David Tattersall"
+   ],
+   "directors": [
+    "George Lucas"
+   ],
+   "leads": [
+    "Ewan McGregor",
+    "Natalie Portman"
+   ],
+   "links": 82
+  },
+  {
+   "id": "Q14171368",
+   "title": "Avengers: Age of Ultron",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Avengers%3A_Age_of_Ultron",
+   "year": 2015,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "superhero"
+   ],
+   "runtime": 140,
+   "setIn": [
+    "Norway",
+    "New York City"
+   ],
+   "filmedIn": [
+    "South Africa",
+    "Seoul"
+   ],
+   "composers": [
+    "Danny Elfman",
+    "Brian Tyler"
+   ],
+   "cinematographers": [
+    "Ben Davis"
+   ],
+   "directors": [
+    "Joss Whedon"
+   ],
+   "leads": [
+    "Robert Downey Jr.",
+    "Chris Hemsworth"
+   ],
+   "links": 82
+  },
+  {
+   "id": "Q61448040",
+   "title": "Parasite",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Parasite_(2019_film)",
+   "year": 2019,
+   "countries": [
+    "South Korea"
+   ],
+   "genres": [
+    "black comedy",
+    "thriller"
+   ],
+   "runtime": 130,
+   "setIn": [
+    "South Korea"
+   ],
+   "filmedIn": [
+    "Seoul",
+    "Jeonju"
+   ],
+   "composers": [
+    "Jung Jae-il"
+   ],
+   "cinematographers": [
+    "Hong Kyung-pyo"
+   ],
+   "directors": [
+    "Bong Joon-ho"
+   ],
+   "leads": [
+    "Song Kang-ho",
+    "Lee Sun-kyun"
+   ],
+   "links": 82
+  },
+  {
+   "id": "Q109116",
+   "title": "The Great Dictator",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/The_Great_Dictator",
+   "year": 1940,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "comedy"
+   ],
+   "runtime": 125,
+   "setIn": [
+    "Tomainia",
+    "Osterlich"
+   ],
+   "filmedIn": [
+    "Los Angeles",
+    "California"
+   ],
+   "composers": [
+    "Charlie Chaplin",
+    "Meredith Willson"
+   ],
+   "cinematographers": [
+    "Roland Totheroh",
+    "Karl Struss"
+   ],
+   "directors": [
+    "Charlie Chaplin"
+   ],
+   "leads": [
+    "Paulette Goddard",
+    "Jack Oakie"
+   ],
+   "links": 81
+  },
+  {
+   "id": "Q172975",
+   "title": "The Departed",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/The_Departed",
+   "year": 2006,
+   "countries": [
+    "United States",
+    "Hong Kong"
+   ],
+   "genres": [
+    "crime thriller",
+    "crime",
+    "thriller",
+    "neo noir"
+   ],
+   "runtime": 150,
+   "setIn": [
+    "Boston"
+   ],
+   "filmedIn": [
+    "South Boston"
+   ],
+   "composers": [
+    "Howard Shore"
+   ],
+   "cinematographers": [
+    "Michael Ballhaus"
+   ],
+   "directors": [
+    "Martin Scorsese"
+   ],
+   "leads": [
+    "Leonardo DiCaprio",
+    "Matt Damon"
+   ],
+   "links": 81
+  },
+  {
+   "id": "Q190086",
+   "title": "Some Like It Hot",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Some_Like_It_Hot",
+   "year": 1959,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "crime"
+   ],
+   "runtime": 120,
+   "setIn": [
+    "Chicago",
+    "Miami"
+   ],
+   "filmedIn": [
+    "San Diego"
+   ],
+   "composers": [
+    "Adolph Deutsch"
+   ],
+   "cinematographers": [
+    "Charles Lang"
+   ],
+   "directors": [
+    "Billy Wilder"
+   ],
+   "leads": [
+    "Marilyn Monroe",
+    "Tony Curtis"
+   ],
+   "links": 81
+  },
+  {
+   "id": "Q232009",
+   "title": "Harry Potter and the Deathly Hallows – Part 2",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Deathly_Hallows_%E2%80%93_Part_2",
+   "year": 2011,
+   "countries": [
+    "United Kingdom",
+    "United States"
+   ],
+   "genres": [
+    "fantasy"
+   ],
+   "runtime": 130,
+   "setIn": [
+    "London",
+    "England"
+   ],
+   "filmedIn": [
+    "London"
+   ],
+   "composers": [
+    "Alexandre Desplat"
+   ],
+   "cinematographers": [
+    "Eduardo Serra"
+   ],
+   "directors": [
+    "David Yates"
+   ],
+   "leads": [
+    "Daniel Radcliffe",
+    "Rupert Grint"
+   ],
+   "links": 81
+  },
+  {
+   "id": "Q108839994",
+   "title": "Oppenheimer",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Oppenheimer_(film)",
+   "year": 2023,
+   "countries": [
+    "United States",
+    "United Kingdom"
+   ],
+   "genres": [
+    "biographical",
+    "thriller",
+    "epic"
+   ],
+   "runtime": 180,
+   "setIn": [
+    "University of Cambridge",
+    "Washington, D.C."
+   ],
+   "filmedIn": [
+    "Los Angeles",
+    "New Mexico"
+   ],
+   "composers": [
+    "Ludwig Göransson"
+   ],
+   "cinematographers": [
+    "Hoyte van Hoytema"
+   ],
+   "directors": [
+    "Christopher Nolan"
+   ],
+   "leads": [
+    "Cillian Murphy",
+    "Emily Blunt"
+   ],
+   "links": 81
+  },
+  {
+   "id": "Q174284",
+   "title": "Raiders of the Lost Ark",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Raiders_of_the_Lost_Ark",
+   "year": 1981,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "action"
+   ],
+   "runtime": 115,
+   "setIn": [
+    "Egypt",
+    "United States"
+   ],
+   "filmedIn": [
+    "San Francisco",
+    "California"
+   ],
+   "composers": [
+    "John Williams"
+   ],
+   "cinematographers": [
+    "Douglas Slocombe"
+   ],
+   "directors": [
+    "Steven Spielberg"
+   ],
+   "leads": [
+    "Harrison Ford",
+    "Karen Allen"
+   ],
+   "links": 80
+  },
+  {
+   "id": "Q25139",
+   "title": "American Beauty",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/American_Beauty_(1999_film)",
+   "year": 1999,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "black comedy",
+    "drama"
+   ],
+   "runtime": 120,
+   "setIn": [
+    "California"
+   ],
+   "filmedIn": [],
+   "composers": [
+    "Thomas Newman"
+   ],
+   "cinematographers": [],
+   "directors": [
+    "Sam Mendes"
+   ],
+   "leads": [
+    "Kevin Spacey",
+    "Annette Bening"
+   ],
+   "links": 80
+  },
+  {
+   "id": "Q160060",
+   "title": "The King's Speech",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/The_King's_Speech",
+   "year": 2010,
+   "countries": [
+    "United Kingdom"
+   ],
+   "genres": [
+    "drama",
+    "historical"
+   ],
+   "runtime": 120,
+   "setIn": [
+    "London"
+   ],
+   "filmedIn": [
+    "London",
+    "Odsal Stadium"
+   ],
+   "composers": [
+    "Alexandre Desplat"
+   ],
+   "cinematographers": [
+    "Danny Cohen"
+   ],
+   "directors": [
+    "Tom Hooper"
+   ],
+   "leads": [
+    "Colin Firth",
+    "Geoffrey Rush"
+   ],
+   "links": 79
+  },
+  {
+   "id": "Q183081",
+   "title": "No Country for Old Men",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/No_Country_for_Old_Men",
+   "year": 2007,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "thriller",
+    "western",
+    "crime",
+    "crime thriller"
+   ],
+   "runtime": 120,
+   "setIn": [
+    "Mexico",
+    "Texas"
+   ],
+   "filmedIn": [
+    "New Mexico"
+   ],
+   "composers": [
+    "Carter Burwell"
+   ],
+   "cinematographers": [
+    "Roger Deakins"
+   ],
+   "directors": [
+    "Ethan Coen",
+    "Joel Coen"
+   ],
+   "leads": [
+    "Tommy Lee Jones",
+    "Javier Bardem"
+   ],
+   "links": 79
+  },
+  {
+   "id": "Q275120",
+   "title": "Captain America: The First Avenger",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Captain_America%3A_The_First_Avenger",
+   "year": 2011,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "superhero",
+    "war"
+   ],
+   "runtime": 125,
+   "setIn": [
+    "Italy",
+    "London"
+   ],
+   "filmedIn": [
+    "New York City",
+    "Los Angeles"
+   ],
+   "composers": [
+    "Alan Silvestri"
+   ],
+   "cinematographers": [
+    "Shelly Johnson"
+   ],
+   "directors": [
+    "Joe Johnston"
+   ],
+   "leads": [
+    "Chris Evans",
+    "Tommy Lee Jones"
+   ],
+   "links": 79
+  },
+  {
+   "id": "Q208263",
+   "title": "The Green Mile",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/The_Green_Mile_(film)",
+   "year": 1999,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "drama",
+    "fantasy"
+   ],
+   "runtime": 190,
+   "setIn": [
+    "Louisiana"
+   ],
+   "filmedIn": [
+    "California",
+    "North Carolina"
+   ],
+   "composers": [
+    "Thomas Newman"
+   ],
+   "cinematographers": [
+    "David Tattersall"
+   ],
+   "directors": [
+    "Frank Darabont"
+   ],
+   "leads": [
+    "Tom Hanks",
+    "David Morse"
+   ],
+   "links": 79
+  },
+  {
+   "id": "Q47221",
+   "title": "Taxi Driver",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Taxi_Driver",
+   "year": 1976,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "neo noir",
+    "drama"
+   ],
+   "runtime": 115,
+   "setIn": [
+    "New York City"
+   ],
+   "filmedIn": [
+    "New York City"
+   ],
+   "composers": [
+    "Bernard Herrmann"
+   ],
+   "cinematographers": [
+    "Michael Chapman"
+   ],
+   "directors": [
+    "Martin Scorsese"
+   ],
+   "leads": [
+    "Robert De Niro",
+    "Jodie Foster"
+   ],
+   "links": 79
+  },
+  {
+   "id": "Q150804",
+   "title": "The Pianist",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/The_Pianist_(2002_film)",
+   "year": 2002,
+   "countries": [
+    "France",
+    "Germany",
+    "United Kingdom",
+    "Poland"
+   ],
+   "genres": [
+    "drama",
+    "biographical",
+    "historical"
+   ],
+   "runtime": 150,
+   "setIn": [
+    "Warsaw",
+    "Warsaw Ghetto"
+   ],
+   "filmedIn": [
+    "Warsaw"
+   ],
+   "composers": [
+    "Wojciech Kilar"
+   ],
+   "cinematographers": [
+    "Paweł Edelman"
+   ],
+   "directors": [
+    "Roman Polanski"
+   ],
+   "leads": [
+    "Adrien Brody",
+    "Thomas Kretschmann"
+   ],
+   "links": 78
+  },
+  {
+   "id": "Q163038",
+   "title": "Psycho",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Psycho_(1960_film)",
+   "year": 1960,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "thriller",
+    "horror"
+   ],
+   "runtime": 110,
+   "setIn": [
+    "Arizona",
+    "California"
+   ],
+   "filmedIn": [
+    "California",
+    "Arizona"
+   ],
+   "composers": [
+    "Bernard Herrmann"
+   ],
+   "cinematographers": [
+    "John L. Russell"
+   ],
+   "directors": [
+    "Alfred Hitchcock"
+   ],
+   "leads": [
+    "Anthony Perkins",
+    "Vera Miles"
+   ],
+   "links": 78
+  },
+  {
+   "id": "Q105598",
+   "title": "Die Hard",
+   "altTitles": [],
+   "wikipedia": "https://en.wikipedia.org/wiki/Die_Hard",
+   "year": 1988,
+   "countries": [
+    "United States"
+   ],
+   "genres": [
+    "action"
+   ],
+   "runtime": 130,
+   "setIn": [
+    "Los Angeles",
+    "Nakatomi Plaza"
+   ],
+   "filmedIn": [
+    "Los Angeles",
+    "Fox Plaza"
+   ],
+   "composers": [
+    "Michael Kamen"
+   ],
+   "cinematographers": [
+    "Jan de Bont"
+   ],
+   "directors": [
+    "John McTiernan"
+   ],
+   "leads": [
+    "Bruce Willis",
+    "Alan Rickman"
+   ],
+   "links": 78
+  }
+ ]
+}

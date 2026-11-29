@@ -284,3 +284,30 @@ input[type="range"] { width: 100%; accent-color: var(--tungsten); height: 28px; 
 .timer.low .timer-bar span { background: var(--exit); }
 .timer.low .timer-text b { color: var(--exit); }
 .lobby.solo { grid-template-columns: minmax(0, 720px); justify-content: center; }
+
+/* ---- daily clue game ---- */
+.daily-wrap { max-width: 720px; margin: 0 auto; width: 100%; }
+.daily-title { font-size: clamp(36px, 7vw, 56px); margin: 0; }
+.clues { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.clue { display: grid; grid-template-columns: 36px 1fr; gap: 12px; align-items: start; padding: 12px 14px; border: 1px dashed var(--line); border-radius: var(--r); }
+.clue p { margin: 2px 0 0; }
+.clue.on { border-style: solid; background: var(--room-2); }
+.clue.on p { font-size: 18px; font-weight: 600; }
+.clue-n { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 99px; border: 1px solid var(--line); color: var(--dim); }
+.clue.on .clue-n { background: var(--tungsten); color: var(--tungsten-ink); border-color: var(--tungsten); }
+.guesses { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.guess-row { display: grid; grid-template-columns: 24px 1fr; gap: 10px; padding: 10px 12px; border-radius: var(--r); background: var(--room-2); }
+.guess-row.ok { outline: 1px solid var(--go); }
+.fbs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.fb { font-size: 13px; padding: 2px 8px; border-radius: 99px; border: 1px solid var(--line); color: var(--dim); }
+.fb.ok { border-color: var(--go); color: var(--go); }
+.fb.x { color: var(--dim); }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; text-align: center; }
+.stats b { display: block; font-size: 26px; }
+.stats span { font-size: 13px; color: var(--dim); }
+.dist { display: grid; gap: 4px; }
+.dist-row { display: grid; grid-template-columns: 16px 1fr; gap: 8px; align-items: center; }
+.dist-bar { background: var(--line); border-radius: 4px; padding: 0 6px; font-size: 12px; text-align: right; min-width: 22px; }
+.report summary { cursor: pointer; color: var(--dim); font-size: 14px; }
+.credit { font-size: 13px; text-align: center; }
+.credit a { color: var(--dim); }

@@ -211,6 +211,7 @@
         </label>
         <button class="btn btn-primary btn-big" data-act="create">Create a room</button>
         <button class="btn btn-big" data-act="solo">Play solo</button>
+        <a class="btn btn-big" href="/daily">Today's daily puzzle</a>
         <div class="or">or join one</div>
         <label class="field">Room code
           <input class="input input-code" id="codeInput" maxlength="4" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ABCD" value="${esc(code)}">

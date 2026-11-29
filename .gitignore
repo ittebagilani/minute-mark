@@ -1,2 +1,5 @@
 node_modules/
 .env
+data/.cache/
+data/sample*.json
+data/*.report.json

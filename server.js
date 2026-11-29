@@ -4,6 +4,7 @@ const express = require('express');
 const { Server } = require('socket.io');
 const { Room, makeCode } = require('./lib/game');
 const { GENRES, createProvider, demoSvg } = require('./lib/movies');
+const { Daily } = require('./lib/daily');
 
 const PORT = Number(process.env.PORT) || 3000;
 const provider = createProvider();
@@ -11,11 +12,63 @@ const rooms = new Map();
 
 const app = express();
 app.disable('x-powered-by');
+app.set('trust proxy', 1); // Render sits behind one proxy; needed for per-IP limits
+const daily = new Daily();
+
+// Basic security headers on every response.
+app.use((req, res, next) => {
+  res.set({
+    'X-Content-Type-Options': 'nosniff',
+    'Referrer-Policy': 'strict-origin-when-cross-origin',
+    'X-Frame-Options': 'DENY',
+    'Strict-Transport-Security': 'max-age=31536000',
+  });
+  if (req.path === '/daily' || req.path === '/daily.html') {
+    res.set('Content-Security-Policy', "default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'");
+  }
+  next();
+});
+
+// A small per-IP rate limit for the daily API.
+const hits = new Map();
+function limit(max) {
+  return (req, res, next) => {
+    const key = req.ip + req.path;
+    const now = Date.now();
+    const h = hits.get(key) || { n: 0, reset: now + 60e3 };
+    if (now > h.reset) { h.n = 0; h.reset = now + 60e3; }
+    h.n += 1;
+    hits.set(key, h);
+    if (h.n > max) return res.status(429).json({ error: 'Too many requests. Wait a minute.' });
+    next();
+  };
+}
+setInterval(() => { const now = Date.now(); for (const [k, h] of hits) if (now > h.reset) hits.delete(k); }, 60e3).unref();
 // Revalidate every load so players never run an old client after a deploy.
 app.use(express.static(path.join(__dirname, 'public'), { maxAge: 0, etag: true, lastModified: true, setHeaders: (res) => res.set('Cache-Control', 'no-cache') }));
 
 app.get('/api/meta', (_req, res) => res.json({ genres: GENRES, provider: provider.name, clips: !!provider.ytKey, year: new Date().getFullYear() }));
 app.get('/healthz', (_req, res) => res.send('ok'));
+
+// ---- daily clue game --------------------------------------------------------
+app.get('/daily', (_req, res) => res.sendFile(path.join(__dirname, 'public', 'daily.html')));
+const dailyApi = express.Router();
+dailyApi.use(express.json({ limit: '4kb' }));
+dailyApi.use((req, res, next) => { res.set('Cache-Control', 'no-store'); next(); });
+const wrap = (fn) => (req, res) => {
+  try { res.json(fn(req)); } catch (e) { res.status(400).json({ error: e.message || 'Something went wrong.' }); }
+};
+dailyApi.get('/', limit(60), wrap((req) => daily.view(String(req.query.date || ''), String(req.query.t || ''))));
+dailyApi.post('/guess', limit(30), wrap((req) => daily.guess(String(req.body.date || ''), String(req.body.token || ''), req.body.guess)));
+dailyApi.get('/titles', limit(120), wrap((req) => ({ results: daily.suggest(String(req.query.q || '').slice(0, 80)) })));
+dailyApi.post('/report', limit(5), wrap((req) => {
+  const v = daily.view(String(req.body.date || ''), String(req.body.token || ''));
+  if (v.status === 'playing') throw new Error('Finish the puzzle first.');
+  const note = String(req.body.note || '').replace(/[\u0000-\u001f]/g, ' ').slice(0, 300);
+  console.log(`[report] puzzle #${v.number} (${v.answer.title}): ${note}`);
+  return { ok: true };
+}));
+app.use('/api/daily', dailyApi);
 
 app.get('/demo/poster/:id.svg', (req, res) => res.type('image/svg+xml').send(demoSvg(req.params.id, 0, true)));
 app.get('/demo/frame/:id/:n.svg', (req, res) => res.type('image/svg+xml').send(demoSvg(req.params.id, Number(req.params.n) || 0, false)));
